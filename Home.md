@@ -14,4 +14,4 @@ The current working branch is: **`staging`**.
 
 ## Starting Out
 
-To begin using this repo, refer to Start Here in the wiki.
+To begin using this repo, refer to [Start Here](https://github.com/shenc909/rl_sar/wiki/Start-Here) in the wiki.
