@@ -50,3 +50,22 @@ Debug build options are supported for use with external debugging tools (e.g. `g
 **Building for Unitree Go2 (ROS 2 API)**
 
 `./build.sh -r go2`
+
+## Testing
+
+### Simulation
+
+Testing in simulation can be done by first running the simulation:
+
+`source install/setup.bash`
+`ros2 launch rl_sar gazebo.launch.py rname:=go2`
+
+Then running the low-level control executable:
+
+`ros2 run rl_sar rl_sim`
+
+## Deployment
+
+To deploy, simply build the package on the Go2 robot and run the low level control executable
+
+`ros2 run rl_sar rl_real_go2_ros2`
