@@ -58,6 +58,7 @@ Debug build options are supported for use with external debugging tools (e.g. `g
 Testing in simulation can be done by first running the simulation:
 
 `source install/setup.bash`
+
 `ros2 launch rl_sar gazebo.launch.py rname:=go2`
 
 Then running the low-level control executable:
